@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Z2A Academy - Student Portal</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- jsPDF CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Z2A Academy</h1>
+    <p class="sub">Student Result Portal</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Find Result</h2>
+      <form id="searchForm">
+        <label>Roll Number
+          <input id="roll" required />
+        </label>
+        <label>Date of Birth
+          <input id="dob" type="date" required />
+        </label>
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <section id="resultSection" class="card hidden">
+      <h2>Result</h2>
+      <div id="studentInfo"></div>
+      <table id="marksTable"></table>
+      <p id="summary"></p>
+      <button id="downloadPdfBtn">Download PDF</button>
+    </section>
+  </main>
+
+  <footer>
+    <small>© Z2A Academy</small>
+  </footer>
+
+<script src="js/student.js"></script>
+</body>
+</html>

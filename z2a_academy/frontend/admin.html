@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Z2A Academy - Admin</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Z2A Academy</h1>
+    <p class="sub">Admin Portal</p>
+  </header>
+
+  <main class="container">
+    <section class="card" id="loginCard">
+      <h2>Admin Login</h2>
+      <form id="loginForm">
+        <label>Username
+          <input id="adminUser" value="Z2A" required />
+        </label>
+        <label>Password
+          <input id="adminPass" type="password" value="1234" required />
+        </label>
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <section class="card hidden" id="adminPanel">
+      <h2>Add Student Result</h2>
+      <form id="addStudentForm">
+        <label>Name<input id="name" required /></label>
+        <label>Roll<input id="roll" required /></label>
+        <label>Date of Birth<input id="dob" type="date" required /></label>
+        <label>Grade<input id="grade" /></label>
+
+        <div id="subjectsWrap">
+          <h3>Subjects (1-10)</h3>
+          <div class="subjectRow">
+            <input class="subName" placeholder="Subject name" required />
+            <input class="subMarks" type="number" placeholder="Marks" required min="0" max="100" />
+            <button class="removeSub" type="button">Remove</button>
+          </div>
+        </div>
+        <button id="addSubBtn" type="button">Add Subject</button>
+        <br />
+        <button type="submit">Save Student</button>
+      </form>
+
+      <hr />
+      <h3>Search Student (Admin)</h3>
+      <form id="adminSearchForm">
+        <label>Roll<input id="adminSearchRoll" /></label>
+        <button type="submit">Search</button>
+      </form>
+      <div id="adminSearchResult"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© Z2A Academy</small>
+  </footer>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
